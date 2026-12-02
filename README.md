@@ -3,7 +3,7 @@
 **Tagline:** *Understand Fire Patterns. Detect Anomalies. Protect Our Planet.*
 
 [![Live Production Website](https://img.shields.io/badge/Live%20Website-firewatch--1.vercel.app-22c55e?style=for-the-badge&logo=vercel&logoColor=white)](https://firewatch-1.vercel.app/)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Chida--46%2FFIREWATCH-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chida-46/FIREWATCH)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Vishnu21112006%2FNASA__Firewatch-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vishnu21112006/NASA_Firewatch)
 [![NASA FIRMS Integration](https://img.shields.io/badge/NASA%20FIRMS-MODIS%20%7C%20VIIRS-e05d44?style=for-the-badge&logo=nasa&logoColor=white)](https://firms.modaps.eosdis.nasa.gov/)
 [![Production Status](https://img.shields.io/badge/Production%20Status-Verified%20%26%20Active-brightgreen?style=for-the-badge)](https://firewatch-1.vercel.app/)
 
@@ -11,7 +11,7 @@
 
 ### 🌐 Live Production Deployment
 - **Public Web Application:** [https://firewatch-1.vercel.app/](https://firewatch-1.vercel.app/)
-- **GitHub Repository:** [https://github.com/Chida-46/FIREWATCH](https://github.com/Chida-46/FIREWATCH)
+- **GitHub Repository:** [https://github.com/Vishnu21112006/NASA_Firewatch](https://github.com/Vishnu21112006/NASA_Firewatch)
 - **Deployment Platform:** Vercel (Global Edge CDN) + Render / Docker (FastAPI Geospatial Backend)
 
 ---
@@ -148,13 +148,13 @@ The FIREWATCH web application will open at `http://localhost:5173` (or `http://l
 
 ### Option A: Vercel (Frontend) + Render (Backend)
 - **Frontend on Vercel:**
-  - Import `Chida-46/FIREWATCH` into Vercel.
+  - Import `Vishnu21112006/NASA_Firewatch` into Vercel.
   - Set Root Directory to `frontend`.
   - Build command: `npm run build`.
   - Output directory: `dist`.
   - Environment Variable: `VITE_API_URL` pointing to the Render backend URL.
 - **Backend on Render:**
-  - Create a Web Service from `Chida-46/FIREWATCH`.
+  - Create a Web Service from `Vishnu21112006/NASA_Firewatch`.
   - Root directory: `backend`.
   - Build command: `pip install -r requirements.txt`.
   - Start command: `python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT`.

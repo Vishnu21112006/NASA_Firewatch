@@ -3,7 +3,7 @@
 Interactive geospatial fire intelligence application built with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS**, **Three.js**, and **Leaflet**.
 
 - **Live Production URL:** [https://firewatch-1.vercel.app/](https://firewatch-1.vercel.app/)
-- **GitHub Repository:** [https://github.com/Chida-46/FIREWATCH](https://github.com/Chida-46/FIREWATCH)
+- **GitHub Repository:** [https://github.com/Vishnu21112006/NASA_Firewatch](https://github.com/Vishnu21112006/NASA_Firewatch)
 
 ---
 
